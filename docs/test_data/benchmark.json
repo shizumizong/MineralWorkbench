@@ -1,0 +1,70 @@
+{
+  "imgsz": 224,
+  "test_images": 1130,
+  "classes": [
+    "biotite",
+    "bornite",
+    "chrysocolla",
+    "malachite",
+    "muscovite",
+    "pyrite",
+    "quartz"
+  ],
+  "pt": {
+    "size_mb": 3.21,
+    "accuracy": 0.8876,
+    "correct": 1003,
+    "total": 1130,
+    "per_class_acc": {
+      "biotite": 0.9626,
+      "bornite": 0.6548,
+      "chrysocolla": 0.8519,
+      "malachite": 0.935,
+      "muscovite": 0.4348,
+      "pyrite": 0.9862,
+      "quartz": 0.9198
+    },
+    "avg_ms": 35.1,
+    "p50_ms": 28.82,
+    "p95_ms": 68.68,
+    "path": "runs/mineral_yolo26n_cls-5/weights/best.pt"
+  },
+  "onnx_fp32": {
+    "size_mb": 6.18,
+    "accuracy": 0.8885,
+    "correct": 1004,
+    "total": 1130,
+    "per_class_acc": {
+      "biotite": 0.9673,
+      "bornite": 0.6548,
+      "chrysocolla": 0.8519,
+      "malachite": 0.945,
+      "muscovite": 0.4203,
+      "pyrite": 0.9817,
+      "quartz": 0.9198
+    },
+    "avg_ms": 4.39,
+    "p50_ms": 4.08,
+    "p95_ms": 5.39,
+    "path": "models/mineral_fp32.onnx"
+  },
+  "onnx_int8": {
+    "size_mb": 1.8,
+    "accuracy": 0.8894,
+    "correct": 1005,
+    "total": 1130,
+    "per_class_acc": {
+      "biotite": 0.9673,
+      "bornite": 0.6548,
+      "chrysocolla": 0.8519,
+      "malachite": 0.935,
+      "muscovite": 0.4493,
+      "pyrite": 0.9862,
+      "quartz": 0.9198
+    },
+    "avg_ms": 3.75,
+    "p50_ms": 3.47,
+    "p95_ms": 4.56,
+    "path": "models/mineral_int8.onnx"
+  }
+}

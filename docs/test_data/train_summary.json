@@ -1,0 +1,13 @@
+{
+  "run_name": "mineral_yolo26n_cls-5",
+  "model": "yolo26-cls.yaml",
+  "epochs": 100,
+  "batch": 32,
+  "imgsz": 224,
+  "device": "0",
+  "top1": 0.88761,
+  "best_epoch": 100,
+  "best_weight": "runs/mineral_yolo26n_cls-5/weights/best.pt",
+  "started_at": "2026-12-31 15:03:30",
+  "finished_at": "2026-12-31 16:01:00"
+}

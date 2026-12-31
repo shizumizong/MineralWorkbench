@@ -1,0 +1,54 @@
+{
+    "admin_menus": [
+        "label",
+        "train",
+        "infer",
+        "quant",
+        "int8infer",
+        "records"
+    ],
+    "database": "mysql://127.0.0.1:3306/mineral_workbench",
+    "infer_logged": true,
+    "infer_records_after": 4,
+    "infer_records_before": 0,
+    "label_count": 14,
+    "log_count": 7,
+    "login_wrong_password_rejected": true,
+    "pass": true,
+    "project_root": "E:/free/gongchenganli/MineralWorkbench",
+    "recent_infer": [
+        {
+            "backend": "int8",
+            "class": "chrysocolla",
+            "ms": 11.1,
+            "prob": 0.992157
+        },
+        {
+            "backend": "onnx",
+            "class": "chrysocolla",
+            "ms": 10.7,
+            "prob": 0.995227
+        },
+        {
+            "backend": "onnx",
+            "class": "chrysocolla",
+            "ms": 15.1,
+            "prob": 0.995227
+        },
+        {
+            "backend": "pt",
+            "class": "chrysocolla",
+            "ms": 1367.8,
+            "prob": 0.995227
+        }
+    ],
+    "researcher_login_ok": true,
+    "researcher_menus": [
+        "label",
+        "infer",
+        "int8infer",
+        "records"
+    ],
+    "service_ready": true,
+    "tab_count": 6
+}
