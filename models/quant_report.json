@@ -1,0 +1,24 @@
+{
+  "fp32": "E:\\free\\gongchenganli\\MineralWorkbench\\models\\mineral_fp32.onnx",
+  "int8": "E:\\free\\gongchenganli\\MineralWorkbench\\models\\mineral_int8.onnx",
+  "fp32_mb": 6.18,
+  "int8_mb": 1.8,
+  "acc_fp32": 0.84,
+  "acc_int8": 0.84,
+  "ms_fp32": 21.8,
+  "ms_int8": 18.9,
+  "samples": 100,
+  "calib": 100,
+  "imgsz": 224,
+  "classes": [
+    "biotite",
+    "bornite",
+    "chrysocolla",
+    "malachite",
+    "muscovite",
+    "pyrite",
+    "quartz"
+  ],
+  "weight": "best.pt",
+  "time": "2026-12-31 16:01"
+}

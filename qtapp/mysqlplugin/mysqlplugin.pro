@@ -1,0 +1,11 @@
+QT += sql sql-private
+TEMPLATE = lib
+TARGET = qsqlmysql
+CONFIG += plugin release c++17
+INCLUDEPATH += "E:/free/gongchenganli/kygl-system/tools/mysql-8.0.46-winx64/include"
+LIBS += -L"E:/free/gongchenganli/kygl-system/tools/mysql-8.0.46-winx64/lib" -lmysql
+SOURCES += main.cpp qsql_mysql.cpp
+HEADERS += qsql_mysql_p.h
+DESTDIR = $$PWD/bin
+OBJECTS_DIR = $$PWD/build
+MOC_DIR = $$PWD/build

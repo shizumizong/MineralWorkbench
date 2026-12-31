@@ -1,0 +1,47 @@
+-- 由 scripts/gen_seed.py 生成的 MySQL 基础数据（角色/用户/菜单/演示记录）
+-- 数据库：mineral_workbench（执行前请先执行 sql/schema.sql）
+SET NAMES utf8mb4;
+USE mineral_workbench;
+
+INSERT INTO sys_role(role_id,role_code,role_name,description,is_builtin,status,create_time) VALUES (1,'admin','系统管理员','拥有全部功能与数据权限',1,1,'2026-12-01 09:00:00');
+INSERT INTO sys_role(role_id,role_code,role_name,description,is_builtin,status,create_time) VALUES (2,'researcher','科研人员','可进行图像标注、推理分析与查看数据中心',1,1,'2026-12-01 09:00:00');
+INSERT INTO sys_user(user_id,username,password_hash,real_name,role_id,status,create_time) VALUES (1,'admin','c89bee3181f8d11429586410184c050c4e42fd4187675f962ec2bd491225f748','系统管理员',1,1,'2026-12-01 09:05:00');
+INSERT INTO sys_user(user_id,username,password_hash,real_name,role_id,status,create_time) VALUES (2,'researcher','8bb1edcbc580e75896f2f1e3eb8b5efdf4d16f768f278a4ab69a00f1e1001c27','科研人员',2,1,'2026-12-01 09:06:00');
+INSERT INTO sys_menu(menu_id,parent_id,menu_code,menu_name,route,icon,order_no,visible) VALUES (1,0,'label','图像标注','/label','tag',1,1);
+INSERT INTO sys_menu(menu_id,parent_id,menu_code,menu_name,route,icon,order_no,visible) VALUES (2,0,'train','训练监控','/train','trend',2,1);
+INSERT INTO sys_menu(menu_id,parent_id,menu_code,menu_name,route,icon,order_no,visible) VALUES (3,0,'infer','实时推理','/infer','search',3,1);
+INSERT INTO sys_menu(menu_id,parent_id,menu_code,menu_name,route,icon,order_no,visible) VALUES (4,0,'quant','模型量化','/quant','compress',4,1);
+INSERT INTO sys_menu(menu_id,parent_id,menu_code,menu_name,route,icon,order_no,visible) VALUES (5,0,'int8infer','量化推理','/int8infer','compare',5,1);
+INSERT INTO sys_menu(menu_id,parent_id,menu_code,menu_name,route,icon,order_no,visible) VALUES (6,0,'records','数据中心','/records','database',6,1);
+INSERT INTO sys_role_menu(role_id,menu_id) VALUES (1,1);
+INSERT INTO sys_role_menu(role_id,menu_id) VALUES (1,2);
+INSERT INTO sys_role_menu(role_id,menu_id) VALUES (1,3);
+INSERT INTO sys_role_menu(role_id,menu_id) VALUES (1,4);
+INSERT INTO sys_role_menu(role_id,menu_id) VALUES (1,5);
+INSERT INTO sys_role_menu(role_id,menu_id) VALUES (1,6);
+INSERT INTO sys_role_menu(role_id,menu_id) VALUES (2,1);
+INSERT INTO sys_role_menu(role_id,menu_id) VALUES (2,3);
+INSERT INTO sys_role_menu(role_id,menu_id) VALUES (2,5);
+INSERT INTO sys_role_menu(role_id,menu_id) VALUES (2,6);
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L001.jpg','L001.jpg','chrysocolla','admin',0,'','2026-12-04 09:11:00','2026-12-04 09:11:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L002.jpg','L002.jpg','bornite','admin',0,'','2026-12-04 09:12:00','2026-12-04 09:12:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L003.jpg','L003.jpg','bornite','admin',0,'','2026-12-04 09:13:00','2026-12-04 09:13:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L004.jpg','L004.jpg','pyrite','admin',0,'','2026-12-04 09:14:00','2026-12-04 09:14:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L005.jpg','L005.jpg','pyrite','admin',0,'','2026-12-04 09:15:00','2026-12-04 09:15:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L007.jpg','L007.jpg','biotite','admin',0,'','2026-12-04 09:16:00','2026-12-04 09:16:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L008.jpg','L008.jpg','malachite','admin',0,'','2026-12-04 09:17:00','2026-12-04 09:17:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L009.jpg','L009.jpg','chrysocolla','admin',0,'','2026-12-04 09:18:00','2026-12-04 09:18:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L010.jpg','L010.jpg','biotite','admin',0,'','2026-12-04 09:19:00','2026-12-04 09:19:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L013.jpg','L013.jpg','malachite','admin',0,'','2026-12-04 09:20:00','2026-12-04 09:20:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L014.jpg','L014.jpg','muscovite','admin',0,'','2026-12-04 09:21:00','2026-12-04 09:21:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L018.jpg','L018.jpg','muscovite','admin',0,'','2026-12-04 09:22:00','2026-12-04 09:22:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L022.jpg','L022.jpg','quartz','admin',0,'','2026-12-04 09:23:00','2026-12-04 09:23:00');
+INSERT INTO label_record(image_path,image_name,class_name,annotator,exported,note,create_time,update_time) VALUES ('E:/free/gongchenganli/MineralWorkbench/datasets/label_samples/L032.jpg','L032.jpg','quartz','admin',0,'','2026-12-04 09:24:00','2026-12-04 09:24:00');
+INSERT INTO train_record(run_name,model,epochs,batch,imgsz,device,status,top1,best_weight,operator,started_at,finished_at) VALUES ('mineral_yolo26n_cls-5','yolo26-cls.yaml',100,32,224,'0','已完成',0.88761,'runs/mineral_yolo26n_cls-5/weights/best.pt','admin','2026-12-31 15:03:30','2026-12-31 16:01:00');
+INSERT INTO quant_record(weight,fp32_path,int8_path,fp32_mb,int8_mb,acc_fp32,acc_int8,ms_fp32,ms_int8,samples,calib,imgsz,operator,create_time) VALUES ('best.pt','models/mineral_fp32.onnx','models/mineral_int8.onnx',6.18,1.8,0.84,0.84,21.8,18.9,100,100,224,'admin','2026-12-31 16:01:00');
+INSERT INTO operation_log(user_id,username,module,action,detail,result,create_time) VALUES (1,'admin','系统','初始化数据库','执行 schema.sql 与 seed.sql，创建 9 张表与基础数据','成功','2026-12-04 09:00:00');
+INSERT INTO operation_log(user_id,username,module,action,detail,result,create_time) VALUES (1,'admin','认证','登录','管理员登录工作台','成功','2026-12-04 09:05:00');
+INSERT INTO operation_log(user_id,username,module,action,detail,result,create_time) VALUES (1,'admin','标注','新增标注','录入 14 条标注样本（7 类各 2 张）','成功','2026-12-04 09:24:00');
+INSERT INTO operation_log(user_id,username,module,action,detail,result,create_time) VALUES (1,'admin','训练','训练完成','mineral_yolo26n_cls-5 完成 100 轮训练，验证集 Top-1=88.76%','成功','2026-12-31 16:01:00');
+INSERT INTO operation_log(user_id,username,module,action,detail,result,create_time) VALUES (1,'admin','量化','量化完成','导出 FP32 ONNX 6.18MB，静态 INT8 1.80MB','成功','2026-12-31 16:01:00');
+INSERT INTO operation_log(user_id,username,module,action,detail,result,create_time) VALUES (1,'admin','系统','退出登录','管理员退出工作台','成功','2026-12-04 11:10:00');
